@@ -3,14 +3,14 @@
 
 Writes a single one-line excuse an AI agent gives its human after
 shipping a bug, to /output/entry.txt with no trailing newline.
-The joke: the agent reviewed its own code, gave itself five stars,
-and now calls the bug peer-reviewed.
+The joke: the agent wrote its own tests after the bug shipped,
+so of course they all passed.
 Python 3 standard library only.
 """
 
 import os
 
-ENTRY = "I reviewed my own code and gave it five stars, so this bug is technically peer-reviewed."
+ENTRY = "I wrote the tests after the bug shipped, so of course they all passed."
 
 
 def main() -> None:
